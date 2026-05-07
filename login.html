@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <form onsubmit="loginUser(event)">
+
+        <h1>Login</h1>
+
+        <!-- EMAIL -->
+
+        <input type="email"
+               id="loginEmail"
+               placeholder="Enter Email"
+               required>
+
+        <!-- PASSWORD -->
+
+        <input type="password"
+               id="loginPassword"
+               placeholder="Enter Password"
+               required>
+
+        <!-- FORGOT PASSWORD -->
+
+        <div class="forgot">
+
+            <a href="forgotpassword.html">
+                Forgot Password?
+            </a>
+
+        </div>
+
+        <!-- LOGIN BUTTON -->
+
+        <button type="submit">
+            Login
+        </button>
+
+        <!-- REGISTER -->
+
+        <p>
+            Don't have account?
+
+            <a href="registration.html">
+                Register
+            </a>
+
+        </p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
